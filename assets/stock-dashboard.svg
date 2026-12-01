@@ -10,9 +10,9 @@
 <rect x="270" y="43" width="145" height="28" rx="14" fill="#281a28" stroke="#f04f73"/>
 <text x="342" y="62" fill="#ff6687" font-size="10" font-weight="700" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="1">SECTOR · C++</text>
 <text x="120" y="96" fill="#9da7b3" font-size="13" font-weight="400" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif" >Ramdani Mulyadi · GitHub · contribution index</text>
-<text x="900" y="73" fill="#f0f6fc" font-size="39" font-weight="800" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" >39</text>
+<text x="900" y="73" fill="#f0f6fc" font-size="39" font-weight="800" text-anchor="end" font-family="Inter, Segoe UI, Arial, sans-serif" >43</text>
 <text x="900" y="98" fill="#9da7b3" font-size="10" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="0.7">CONTRIBUTIONS / LAST 30 DAYS</text>
-<text x="900" y="120" fill="#3fb950" font-size="11" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >▲  +875.0% VS PRIOR 30D</text>
+<text x="900" y="120" fill="#3fb950" font-size="11" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >▲  +975.0% VS PRIOR 30D</text>
 <rect x="30" y="145" width="900" height="440" rx="12" fill="#0e141b" stroke="#27313b" stroke-width="1"/>
 <text x="58" y="181" fill="#e6edf3" font-size="12" font-weight="700" text-anchor="start" font-family="Inter, Segoe UI, Arial, sans-serif" letter-spacing="1.2">CONTRIBUTION INDEX</text>
 <text x="900" y="181" fill="#8b949e" font-size="10" font-weight="500" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >7D ROLLING · WEEKLY CANDLES</text>
@@ -107,9 +107,9 @@
 <line x1="857.6" y1="220.0" x2="857.6" y2="390.8" stroke="#3fb950" stroke-width="1.6"/>
 <rect x="849.6" y="220.0" width="16.0" height="94.0" rx="1" fill="#3fb950"/>
 <rect x="849.6" y="432.0" width="16.0" height="48.0" rx="1" fill="#66717d" opacity="0.62"/>
-<line x1="889.2" y1="228.5" x2="889.2" y2="245.6" stroke="#ff5555" stroke-width="1.6"/>
-<rect x="881.2" y="228.5" width="16.0" height="17.1" rx="1" fill="#ff5555"/>
-<rect x="881.2" y="478.0" width="16.0" height="2.0" rx="1" fill="#66717d" opacity="0.62"/>
+<line x1="889.2" y1="220.0" x2="889.2" y2="228.5" stroke="#3fb950" stroke-width="1.6"/>
+<rect x="881.2" y="220.0" width="16.0" height="8.5" rx="1" fill="#3fb950"/>
+<rect x="881.2" y="470.0" width="16.0" height="10.0" rx="1" fill="#66717d" opacity="0.62"/>
 <text x="84" y="522" fill="#8b949e" font-size="9" font-weight="400" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >VOLUME = CONTRIBUTIONS PER WEEK · LAST 26 WEEKS</text>
 <text x="905" y="522" fill="#687582" font-size="9" font-weight="400" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >SOURCE: GITHUB</text>
 <rect x="58" y="540" width="844" height="35" rx="4" fill="#151d26"/>
