@@ -107,8 +107,8 @@
 <line x1="857.6" y1="220.0" x2="857.6" y2="356.7" stroke="#ff5555" stroke-width="1.6"/>
 <rect x="849.6" y="228.5" width="16.0" height="128.1" rx="1" fill="#ff5555"/>
 <rect x="849.6" y="464.0" width="16.0" height="16.0" rx="1" fill="#66717d" opacity="0.62"/>
-<line x1="889.2" y1="339.6" x2="889.2" y2="356.7" stroke="#ff5555" stroke-width="1.6"/>
-<rect x="881.2" y="339.6" width="16.0" height="17.1" rx="1" fill="#ff5555"/>
+<line x1="889.2" y1="339.6" x2="889.2" y2="365.2" stroke="#ff5555" stroke-width="1.6"/>
+<rect x="881.2" y="339.6" width="16.0" height="25.6" rx="1" fill="#ff5555"/>
 <rect x="881.2" y="470.0" width="16.0" height="10.0" rx="1" fill="#66717d" opacity="0.62"/>
 <text x="889.2115384615385" y="502" fill="#768390" font-size="9" font-weight="500" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >DEC</text>
 <text x="84" y="522" fill="#8b949e" font-size="9" font-weight="400" text-anchor="start" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >VOLUME = CONTRIBUTIONS PER WEEK · LAST 26 WEEKS</text>
